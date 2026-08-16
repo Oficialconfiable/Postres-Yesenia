@@ -6,14 +6,14 @@
     <title>Postres Yesenia - Gelatinas y Postres Deliciosos</title>
     
     <!-- Meta tags para WhatsApp y redes sociales -->
-    <meta property="og:title" content="🍰 Postres Yesenia - Gelatinas y Postres Caseros">
-    <meta property="og:description" content="Deliciosas gelatinas, postres y dulces artesanales. ¡Ordena ahora a través de WhatsApp!">
+    <meta property="og:title" content="馃嵃 Postres Yesenia - Gelatinas y Postres Caseros">
+    <meta property="og:description" content="Deliciosas gelatinas, postres y dulces artesanales. 隆Ordena ahora a trav茅s de WhatsApp!">
     <meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 630'%3E%3Crect fill='%23FF69B4' width='1200' height='630'/%3E%3Ctext x='50%25' y='50%25' font-size='80' font-weight='bold' text-anchor='middle' dominant-baseline='middle' fill='white'%3EPostres Yesenia%3C/text%3E%3Ctext x='50%25' y='60%25' font-size='40' text-anchor='middle' dominant-baseline='middle' fill='white'%3E%F0%9F%8D%AE Gelatinas %F0%9F%8D%B0 Postres%3C/text%3E%3C/svg%3E">
     <meta property="og:type" content="website">
     <meta name="theme-color" content="#FF69B4">
     
     <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23FF69B4'/%3E%3Ctext x='50' y='60' font-size='50' font-weight='bold' text-anchor='middle' fill='white'%3E🍰%3C/text%3E%3C/svg%3E">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23FF69B4'/%3E%3Ctext x='50' y='60' font-size='50' font-weight='bold' text-anchor='middle' fill='white'%3E馃嵃%3C/text%3E%3C/svg%3E">
     
     <style>
         * {
@@ -120,7 +120,7 @@
         .product-image.gelatina { background: linear-gradient(135deg, #FF69B4 0%, #FFB6C1 100%); }
         .product-image.flan { background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%); }
         .product-image.mousse { background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%); }
-        .product-image.tiramisú { background: linear-gradient(135deg, #8B7355 0%, #A0826D 100%); }
+        .product-image.tiramis煤 { background: linear-gradient(135deg, #8B7355 0%, #A0826D 100%); }
         .product-image.brownies { background: linear-gradient(135deg, #663300 0%, #8B4513 100%); }
         .product-image.cheesecake { background: linear-gradient(135deg, #FFE4B5 0%, #F0E68C 100%); }
         .product-image.helado { background: linear-gradient(135deg, #87CEEB 0%, #B0E0E6 100%); }
@@ -195,7 +195,7 @@
             font-weight: bold;
         }
 
-        /* Botón CTA fijo */
+        /* Bot贸n CTA fijo */
         .cta-button-fixed {
             position: fixed;
             bottom: 20px;
@@ -238,6 +238,40 @@
             transform: translateX(-50%) scale(0.98);
         }
 
+        /* Animaci贸n pulse */
+        @keyframes pulse {
+            0%, 100% { 
+                transform: scale(1);
+                opacity: 1;
+            }
+            50% { 
+                transform: scale(1.05);
+                opacity: 0.8;
+            }
+        }
+
+        .coming-soon-content {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            height: 100%;
+            color: white;
+            font-weight: 700;
+            text-align: center;
+            padding: 20px;
+            animation: pulse 2s infinite;
+        }
+
+        .coming-soon-icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .coming-soon-text {
+            font-size: 18px;
+        }
+
         /* Responsive */
         @media (max-width: 768px) {
             .products-grid {
@@ -268,16 +302,14 @@
             }
         }
 
-
     </style>
 </head>
 <body>
 
-
     <header>
         <div class="header-content">
             <div class="logo">
-                🍰 Postres Yesenia
+                馃嵃 Postres Yesenia
             </div>
         </div>
     </header>
@@ -285,83 +317,100 @@
     <div class="container">
         <div class="title">
             <h1>Nuestros Deliciosos Postres</h1>
-            <p>Hecho con amor y los mejores ingredientes 💕</p>
+            <p>Hecho con amor y los mejores ingredientes 馃挄</p>
         </div>
 
         <div class="products-grid" id="productsGrid">
-            <!-- Los productos se generarán con JavaScript -->
+            <!-- Los productos se generar谩n con JavaScript -->
         </div>
     </div>
 
     <button class="cta-button-fixed" id="ctaButton">
-        <span>📋 Realiza tu Pedido Aquí</span>
+        <span>馃搵 Realiza tu Pedido Aqu铆</span>
         <span class="button-total" id="buttonTotal">S/ 0.00</span>
     </button>
 
     <script>
         // Productos disponibles
         const products = [
-    {
-        id: 1,
-        name: "FLAN",
-        description: "Gelatina suave y refrescante",
-        price: 8.00,
-        image: "https://i.imgur.com/1GMQxqu.jpg",
-        type: "gelatina"
-    },
-    {
-        id: 2,
-        name: "MUSS",
-        description: "Sabor tradicional peruano",
-        price: 9.00,
-        image :"https://i.imgur.com/BmOERCC.jpg",
-        type: "gelatina"
-    },
-    {
-        id: 3,
-        name: "GELATINA CON FLAN",
-        description: "Cremoso y delicioso",
-        price: 12.00,
-        image: "https://i.imgur.com/Sm2O0hS.jpg",
-        type: "mousse"
-    },
-    {
-        id: 4,
-        name: "NARANJA",
-        description: "Tradicional con dulce de leche",
-        price: 10.00,
-        image: "https://i.imgur.com/DUBujCs.jpg",
-        type: "flan"
-    },
-   {
-    id: 5,
-    name: "Próximamente",
-    description: "Nuevos sabores próximamente",
-    price: 0.00,
-    comingSoon: true,
-    type: "gelatina"
-},
-	
-];
+            {
+                id: 1,
+                name: "FLAN",
+                description: "Gelatina suave y refrescante",
+                price: 8.00,
+                image: "https://i.imgur.com/1GMQxqu.jpg",
+                type: "gelatina"
+            },
+            {
+                id: 2,
+                name: "MUSS",
+                description: "Sabor tradicional peruano",
+                price: 9.00,
+                image: "https://i.imgur.com/BmOERCC.jpg",
+                type: "gelatina"
+            },
+            {
+                id: 3,
+                name: "GELATINA CON FLAN",
+                description: "Cremoso y delicioso",
+                price: 12.00,
+                image: "https://i.imgur.com/Sm2O0hS.jpg",
+                type: "mousse"
+            },
+            {
+                id: 4,
+                name: "NARANJA",
+                description: "Tradicional con dulce de leche",
+                price: 10.00,
+                image: "https://i.imgur.com/DUBujCs.jpg",
+                type: "flan"
+            },
+            {
+                id: 5,
+                name: "Pr贸ximamente",
+                description: "Nuevos sabores pr贸ximamente",
+                price: 0.00,
+                comingSoon: true,
+                type: "gelatina"
+            }
+        ];
+
+        // Funci贸n para obtener el contenido de la imagen del producto
+        function getProductImageContent(product) {
+            if (product.comingSoon) {
+                return `<div class="coming-soon-content">
+                    <div class="coming-soon-icon">鈴?/div>
+                    <div class="coming-soon-text">Muy Pronto</div>
+                    <div style="font-size: 12px; margin-top: 5px;">M谩s Sabores</div>
+                </div>`;
+            }
+            
+            if (product.image) {
+                return `<img src="${product.image}" alt="${product.name}" style="width: 100%; height: 100%; object-fit: cover;">`;
+            }
+            
+            return product.emoji || '馃嵃';
+        }
+
         // Renderizar productos
         function renderProducts() {
             const grid = document.getElementById('productsGrid');
             grid.innerHTML = products.map(product => `
                 <div class="product-card">
                     <div class="product-image ${product.type}">
-                ${product.image ? `<img src="${product.image}" alt="${product.name}" style="width: 100%; height: 100%; object-fit: cover;">` : product.emoji}
-            </div>
+                        ${getProductImageContent(product)}
+                    </div>
                     <div class="product-info">
                         <h3 class="product-name">${product.name}</h3>
                         <p class="product-description">${product.description}</p>
                         <p class="product-price">S/ ${product.price.toFixed(2)}</p>
                         ${product.comingSoon ? '' : `
-    <div class="quantity-selector">
-        <button class="qty-btn" onclick="decreaseQty(${product.id})">−</button>
-        <input type="number" class="qty-input" id="qty-${product.id}" value="0" min="0" onchange="updateTotal()">
-        <button class="qty-btn" onclick="increaseQty(${product.id})">+</button>
-    </div>
-`}
+                            <div class="quantity-selector">
+                                <button class="qty-btn" onclick="decreaseQty(${product.id})">鈭?/button>
+                                <input type="number" class="qty-input" id="qty-${product.id}" value="0" min="0" onchange="updateTotal()">
+                                <button class="qty-btn" onclick="increaseQty(${product.id})">+</button>
+                            </div>
+                        `}
                     </div>
                 </div>
             `).join('');
@@ -384,28 +433,33 @@
         function updateTotal() {
             let total = 0;
             products.forEach(product => {
-                const qty = parseInt(document.getElementById(`qty-${product.id}`).value);
-                total += product.price * qty;
+                if (!product.comingSoon) {
+                    const qty = parseInt(document.getElementById(`qty-${product.id}`).value || 0);
+                    total += product.price * qty;
+                }
             });
             document.getElementById('buttonTotal').textContent = `S/ ${total.toFixed(2)}`;
         }
 
-        // Botón "Realiza tu pedido aquí"
+        // Bot贸n "Realiza tu pedido aqu铆"
         document.getElementById('ctaButton').addEventListener('click', () => {
             // Recopilar todos los productos con cantidad > 0
             let pedido = [];
             let total = 0;
 
             products.forEach(product => {
-                const qty = parseInt(document.getElementById(`qty-${product.id}`).value);
-                if (qty > 0) {
-                    pedido.push({
-                        name: product.name,
-                        quantity: qty,
-                        price: product.price,
-                        subtotal: product.price * qty
-                    });
-                    total += product.price * qty;
+                if (!product.comingSoon) {
+                    const qtyElement = document.getElementById(`qty-${product.id}`);
+                    const qty = qtyElement ? parseInt(qtyElement.value || 0) : 0;
+                    if (qty > 0) {
+                        pedido.push({
+                            name: product.name,
+                            quantity: qty,
+                            price: product.price,
+                            subtotal: product.price * qty
+                        });
+                        total += product.price * qty;
+                    }
                 }
             });
 
@@ -416,19 +470,19 @@
             }
 
             // Crear mensaje para WhatsApp
-            let message = "🍰 *PEDIDO DE POSTRES YESENIA* 🍰\n\n";
+            let message = "馃嵃 *PEDIDO DE POSTRES YESENIA* 馃嵃\n\n";
             message += "Productos seleccionados:\n\n";
             
             pedido.forEach(item => {
-                message += `✅ ${item.name}\n`;
+                message += `鉁?${item.name}\n`;
                 message += `   Cantidad: ${item.quantity}\n`;
                 message += `   Precio unitario: S/ ${item.price.toFixed(2)}\n`;
                 message += `   Subtotal: S/ ${item.subtotal.toFixed(2)}\n\n`;
             });
 
-            message += `💰 *TOTAL A PAGAR: S/ ${total.toFixed(2)}*\n\n`;
-            message += "¿Cuándo necesitas tu pedido?\n";
-            message += "¿Alguna indicación especial?";
+            message += `馃挵 *TOTAL A PAGAR: S/ ${total.toFixed(2)}*\n\n`;
+            message += "驴Cu谩ndo necesitas tu pedido?\n";
+            message += "驴Alguna indicaci贸n especial?";
 
             // Enviar a WhatsApp
             const encodedMessage = encodeURIComponent(message);
