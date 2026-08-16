@@ -21,14 +21,14 @@
             padding: 0;
             box-sizing: border-box;
         }
- 
+
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background: linear-gradient(135deg, #FFF5E6 0%, #FFE4F0 100%);
             min-height: 100vh;
             padding-bottom: 40px;
         }
- 
+
         /* Header */
         header {
             background: linear-gradient(135deg, #FF69B4 0%, #FF1493 100%);
@@ -40,7 +40,7 @@
             top: 0;
             z-index: 100;
         }
- 
+
         .header-content {
             max-width: 1200px;
             margin: 0 auto;
@@ -50,7 +50,7 @@
             flex-wrap: wrap;
             gap: 20px;
         }
- 
+
         .logo {
             font-size: 28px;
             font-weight: 700;
@@ -58,31 +58,31 @@
             align-items: center;
             gap: 10px;
         }
- 
+
         /* Container */
         .container {
             max-width: 1200px;
             margin: 0 auto;
             padding: 40px 20px;
         }
- 
+
         .title {
             text-align: center;
             margin-bottom: 50px;
             color: #333;
         }
- 
+
         .title h1 {
             font-size: 42px;
             margin-bottom: 10px;
             color: #FF1493;
         }
- 
+
         .title p {
             font-size: 18px;
             color: #666;
         }
- 
+
         /* Grid de productos */
         .products-grid {
             display: grid;
@@ -90,7 +90,7 @@
             gap: 25px;
             margin-bottom: 40px;
         }
- 
+
         .product-card {
             background: white;
             border-radius: 15px;
@@ -100,12 +100,12 @@
             display: flex;
             flex-direction: column;
         }
- 
+
         .product-card:hover {
             transform: translateY(-10px);
             box-shadow: 0 15px 40px rgba(255, 20, 147, 0.25);
         }
- 
+
         .product-image {
             width: 100%;
             height: 200px;
@@ -116,7 +116,7 @@
             position: relative;
             overflow: hidden;
         }
- 
+
         .product-image.gelatina { background: linear-gradient(135deg, #FF69B4 0%, #FFB6C1 100%); }
         .product-image.flan { background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%); }
         .product-image.mousse { background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%); }
@@ -125,35 +125,35 @@
         .product-image.cheesecake { background: linear-gradient(135deg, #FFE4B5 0%, #F0E68C 100%); }
         .product-image.helado { background: linear-gradient(135deg, #87CEEB 0%, #B0E0E6 100%); }
         .product-image.torta { background: linear-gradient(135deg, #FF1493 0%, #FF69B4 100%); }
- 
+
         .product-info {
             padding: 20px;
             flex-grow: 1;
             display: flex;
             flex-direction: column;
         }
- 
+
         .product-name {
             font-size: 20px;
             font-weight: 700;
             color: #333;
             margin-bottom: 8px;
         }
- 
+
         .product-description {
             font-size: 13px;
             color: #777;
             margin-bottom: 15px;
             line-height: 1.4;
         }
- 
+
         .product-price {
             font-size: 28px;
             font-weight: 700;
             color: #FF1493;
             margin-bottom: 15px;
         }
- 
+
         .quantity-selector {
             display: flex;
             align-items: center;
@@ -163,7 +163,7 @@
             border-radius: 8px;
             padding: 8px;
         }
- 
+
         .qty-btn {
             width: 32px;
             height: 32px;
@@ -178,13 +178,13 @@
             align-items: center;
             justify-content: center;
         }
- 
+
         .qty-btn:hover {
             background: #FF1493;
             color: white;
             border-color: #FF1493;
         }
- 
+
         .qty-input {
             flex: 1;
             text-align: center;
@@ -194,7 +194,7 @@
             font-size: 14px;
             font-weight: bold;
         }
- 
+
         /* Botón CTA fijo */
         .cta-button-fixed {
             position: fixed;
@@ -220,7 +220,7 @@
             gap: 15px;
             flex-wrap: wrap;
         }
- 
+
         .button-total {
             font-size: 16px;
             background: rgba(255, 255, 255, 0.2);
@@ -228,52 +228,52 @@
             border-radius: 20px;
             font-weight: 600;
         }
- 
+
         .cta-button-fixed:hover {
             transform: translateX(-50%) scale(1.05);
             box-shadow: 0 12px 35px rgba(255, 20, 147, 0.5);
         }
- 
+
         .cta-button-fixed:active {
             transform: translateX(-50%) scale(0.98);
         }
- 
+
         /* Responsive */
         @media (max-width: 768px) {
             .products-grid {
                 grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
                 gap: 15px;
             }
- 
+
             .title h1 {
                 font-size: 32px;
             }
- 
+
             header {
                 padding: 20px 15px;
             }
- 
+
             .logo {
                 font-size: 22px;
             }
- 
+
             .cta-button-fixed {
                 padding: 12px 20px;
                 font-size: 16px;
                 width: 85%;
             }
- 
+
             .button-total {
                 font-size: 14px;
             }
         }
- 
- 
+
+
     </style>
 </head>
 <body>
- 
- 
+
+
     <header>
         <div class="header-content">
             <div class="logo">
@@ -281,118 +281,98 @@
             </div>
         </div>
     </header>
- 
+
     <div class="container">
         <div class="title">
             <h1>Nuestros Deliciosos Postres</h1>
             <p>Hecho con amor y los mejores ingredientes 💕</p>
         </div>
- 
+
         <div class="products-grid" id="productsGrid">
             <!-- Los productos se generarán con JavaScript -->
         </div>
     </div>
- 
+
     <button class="cta-button-fixed" id="ctaButton">
         <span>📋 Realiza tu Pedido Aquí</span>
         <span class="button-total" id="buttonTotal">S/ 0.00</span>
     </button>
- 
+
     <script>
         // Productos disponibles
         const products = [
-            {
-                id: 1,
-                name: "Gelatina Fresa",
-                description: "Gelatina suave y refrescante",
-                price: 8.00,
-                emoji: "🍓",
-                type: "gelatina"
-            },
-            {
-                id: 2,
-                name: "Gelatina Lúcuma",
-                description: "Sabor tradicional peruano",
-                price: 9.00,
-                emoji: "🟠",
-                type: "gelatina"
-            },
-            {
-                id: 3,
-                name: "Mousse de Chocolate",
-                description: "Cremoso y delicioso",
-                price: 12.00,
-                emoji: "🍫",
-                type: "mousse"
-            },
-            {
-                id: 4,
-                name: "Flan Casero",
-                description: "Tradicional con dulce de leche",
-                price: 10.00,
-                emoji: "🍮",
-                type: "flan"
-            },
-            {
-                id: 5,
-                name: "Tiramisú Artesanal",
-                description: "Importado y muy cremoso",
-                price: 14.00,
-                emoji: "🎂",
-                type: "tiramisú"
-            },
-            {
-                id: 6,
-                name: "Brownies Chocolate",
-                description: "Warm y con helado",
-                price: 11.00,
-                emoji: "🍫",
-                type: "brownies"
-            },
-            {
-                id: 7,
-                name: "Cheesecake NYC",
-                description: "Clásico de New York",
-                price: 13.00,
-                emoji: "🍰",
-                type: "cheesecake"
-            },
-            {
-                id: 8,
-                name: "Helado Artesanal",
-                description: "Sabores variados",
-                price: 7.00,
-                emoji: "🍦",
-                type: "helado"
-            }
-        ];
- 
+    {
+        id: 1,
+        name: "FLAN",
+        description: "Gelatina suave y refrescante",
+        price: 8.00,
+        image: "https://i.imgur.com/1GMQxqu.jpg",
+        type: "gelatina"
+    },
+    {
+        id: 2,
+        name: "MUSS",
+        description: "Sabor tradicional peruano",
+        price: 9.00,
+        image :"https://i.imgur.com/BmOERCC.jpg",
+        type: "gelatina"
+    },
+    {
+        id: 3,
+        name: "GELATINA CON FLAN",
+        description: "Cremoso y delicioso",
+        price: 12.00,
+        image: "https://i.imgur.com/Sm2O0hS.jpg",
+        type: "mousse"
+    },
+    {
+        id: 4,
+        name: "NARANJA",
+        description: "Tradicional con dulce de leche",
+        price: 10.00,
+        image: "https://i.imgur.com/DUBujCs.jpg",
+        type: "flan"
+    },
+   {
+    id: 5,
+    name: "Próximamente",
+    description: "Nuevos sabores próximamente",
+    price: 0.00,
+    comingSoon: true,
+    type: "gelatina"
+},
+	
+];
         // Renderizar productos
         function renderProducts() {
             const grid = document.getElementById('productsGrid');
             grid.innerHTML = products.map(product => `
                 <div class="product-card">
-                    <div class="product-image ${product.type}">${product.emoji}</div>
+                    <div class="product-image ${product.type}">
+                ${product.image ? `<img src="${product.image}" alt="${product.name}" style="width: 100%; height: 100%; object-fit: cover;">` : product.emoji}
+            </div>
                     <div class="product-info">
                         <h3 class="product-name">${product.name}</h3>
                         <p class="product-description">${product.description}</p>
                         <p class="product-price">S/ ${product.price.toFixed(2)}</p>
-                        <div class="quantity-selector">
-                            <button class="qty-btn" onclick="decreaseQty(${product.id})">−</button>
-                            <input type="number" class="qty-input" id="qty-${product.id}" value="0" min="0" onchange="updateTotal()">
-                            <button class="qty-btn" onclick="increaseQty(${product.id})">+</button>
-                        </div>
+                        ${product.comingSoon ? '' : `
+    <div class="quantity-selector">
+        <button class="qty-btn" onclick="decreaseQty(${product.id})">−</button>
+        <input type="number" class="qty-input" id="qty-${product.id}" value="0" min="0" onchange="updateTotal()">
+        <button class="qty-btn" onclick="increaseQty(${product.id})">+</button>
+    </div>
+`}
                     </div>
                 </div>
             `).join('');
         }
- 
+
         function increaseQty(productId) {
             const input = document.getElementById(`qty-${productId}`);
             input.value = parseInt(input.value) + 1;
             updateTotal();
         }
- 
+
         function decreaseQty(productId) {
             const input = document.getElementById(`qty-${productId}`);
             if (parseInt(input.value) > 0) {
@@ -400,7 +380,7 @@
             }
             updateTotal();
         }
- 
+
         function updateTotal() {
             let total = 0;
             products.forEach(product => {
@@ -409,13 +389,13 @@
             });
             document.getElementById('buttonTotal').textContent = `S/ ${total.toFixed(2)}`;
         }
- 
+
         // Botón "Realiza tu pedido aquí"
         document.getElementById('ctaButton').addEventListener('click', () => {
             // Recopilar todos los productos con cantidad > 0
             let pedido = [];
             let total = 0;
- 
+
             products.forEach(product => {
                 const qty = parseInt(document.getElementById(`qty-${product.id}`).value);
                 if (qty > 0) {
@@ -428,15 +408,15 @@
                     total += product.price * qty;
                 }
             });
- 
+
             // Si no hay productos seleccionados
             if (pedido.length === 0) {
                 alert('Por favor, selecciona al menos un producto y la cantidad que deseas.');
                 return;
             }
- 
+
             // Crear mensaje para WhatsApp
-            let message = "🍰 *HOLA DESEO ESTOS PEDIDOS* 🍰\n\n";
+            let message = "🍰 *PEDIDO DE POSTRES YESENIA* 🍰\n\n";
             message += "Productos seleccionados:\n\n";
             
             pedido.forEach(item => {
@@ -445,18 +425,18 @@
                 message += `   Precio unitario: S/ ${item.price.toFixed(2)}\n`;
                 message += `   Subtotal: S/ ${item.subtotal.toFixed(2)}\n\n`;
             });
- 
+
             message += `💰 *TOTAL A PAGAR: S/ ${total.toFixed(2)}*\n\n`;
             message += "¿Cuándo necesitas tu pedido?\n";
             message += "¿Alguna indicación especial?";
- 
+
             // Enviar a WhatsApp
             const encodedMessage = encodeURIComponent(message);
-            const whatsappURL = `https://wa.me/51914376224?text=${encodedMessage}`;
+            const whatsappURL = `https://wa.me/51?text=${encodedMessage}`;
             
             window.open(whatsappURL, '_blank');
         });
- 
+
         // Inicializar
         renderProducts();
     </script>
